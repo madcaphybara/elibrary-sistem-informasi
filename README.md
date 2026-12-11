@@ -1,5 +1,7 @@
 # TAU e-Library — Arsip 3D Buku Sistem Informasi
 
+**Live Demo:** https://madcaphybara.github.io/elibrary-sistem-informasi/
+
 Halaman arsip katalog buku 3D interaktif (*Curved 3D Book Archive*) berisi kurasi **20 buku cetak bidang Sistem Informasi** (tahun terbit **2009–2022**) yang dihimpun langsung dari katalog OPAC SLiMS **TAU e-Library** (Tanri Abeng University — `https://library.tau.ac.id/index.php`).
 
 Dibangun dalam satu berkas mandiri (`index.html`) menggunakan **plain HTML, CSS, dan vanilla JavaScript** tanpa framework maupun library eksternal.
